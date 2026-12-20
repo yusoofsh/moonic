@@ -10,30 +10,6 @@
       "message": "\"timeout-minutes\" is not set at this job. Set it to avoid wasting runner minutes when the job hangs. Set \"default-minutes\" in the \"missing-timeout\" rule options of the configuration to turn on the --fix fix"
     },
     {
-      "file": ".github/workflows/ci.yml",
-      "rule": "unpinned-uses",
-      "fingerprint": "6766e823487f6305",
-      "context": "8673aeacd7ca01e7",
-      "occurrence": 0,
-      "message": "action \"actions/checkout@v7\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
-    },
-    {
-      "file": ".github/workflows/ci.yml",
-      "rule": "unpinned-uses",
-      "fingerprint": "3c2f150995a2f18a",
-      "context": "4a7a2ae7de5cffd0",
-      "occurrence": 0,
-      "message": "action \"oven-sh/setup-bun@v2\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
-    },
-    {
-      "file": ".github/workflows/ci.yml",
-      "rule": "unpinned-uses",
-      "fingerprint": "e2c564e747601d03",
-      "context": "d374248f3a2182b7",
-      "occurrence": 0,
-      "message": "action \"actions/upload-artifact@v7\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
-    },
-    {
       "file": ".github/workflows/release.yml",
       "rule": "excessive-permissions",
       "fingerprint": "90b223db1cdd1688",
@@ -51,25 +27,9 @@
     },
     {
       "file": ".github/workflows/release.yml",
-      "rule": "unpinned-uses",
-      "fingerprint": "746922661984cc9d",
-      "context": "4c2c06d801eef713",
-      "occurrence": 0,
-      "message": "action \"actions/checkout@v7\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
-    },
-    {
-      "file": ".github/workflows/release.yml",
-      "rule": "unpinned-uses",
-      "fingerprint": "2266f50b6110b396",
-      "context": "675b453a08206119",
-      "occurrence": 0,
-      "message": "action \"oven-sh/setup-bun@v2\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
-    },
-    {
-      "file": ".github/workflows/release.yml",
       "rule": "cache-poisoning",
-      "fingerprint": "0334879ba1729064",
-      "context": "1d47ebe63fd62dab",
+      "fingerprint": "98eb865d10854b4b",
+      "context": "e4f2a7c76b2cc149",
       "occurrence": 0,
       "message": "oven-sh/setup-bun restores a cache although the job runs \"gh release create\", so a poisoned cache entry can end up in the published artifacts. set \"no-cache: true\", or set \"cache-mode: none\" on the job"
     }
