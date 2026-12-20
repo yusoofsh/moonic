@@ -69,7 +69,7 @@
     "@secretlint/secretlint-formatter-sarif": "^10.2.2",
     "@secretlint/secretlint-rule-no-dotenv": "^10.2.2",
     "@secretlint/secretlint-rule-preset-recommend": "^13.1.0",
-    "@vscode/vsce": "^3.7.1"
+    "@vscode/vsce": "^4.1.1"
   },
   "devEngines": {
     "packageManager": {
