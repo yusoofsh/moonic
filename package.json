@@ -66,7 +66,7 @@
     "installedTimestamp": 1643937255289
   },
   "devDependencies": {
-    "@secretlint/secretlint-formatter-sarif": "^10.2.2",
+    "@secretlint/secretlint-formatter-sarif": "^14.1.0",
     "@secretlint/secretlint-rule-no-dotenv": "^14.1.0",
     "@secretlint/secretlint-rule-preset-recommend": "^13.1.0",
     "@vscode/vsce": "^4.1.1"
